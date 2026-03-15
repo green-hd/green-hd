@@ -19,32 +19,21 @@
 <p align="center"><b>---- Apenas um Programador ----</b></p>
 
 <!-- languages ​​from above -->
-<div style="display: flex; gap: 30px; justify-content: center;">
-
+<p align="center" style="gap: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" width="70"/>
-
-
+    &nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="60"/>
-
-
+    &nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" width="70"/>
+</p>
 
-
-
-</div>
-
-
-<!-- languages from below -->
-<div style="margin-top: 55px; display: flex; gap: 30px; justify-content: center">
-
+<p align="center" style="gap: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="70"/>
-
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="70px" />
-
+    &nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="70"/>
+    &nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" width="70"/>
-
-</div>
+</p>
 
 <div align="center" style="margin-top: 50px">
   <img height="150" widht="150" src="https://raw.githubusercontent.com/recaihd/recaihd/output/pacman-contribution-graph-dark.svg" alt="Pacman Graph" />
