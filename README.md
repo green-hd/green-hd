@@ -14,12 +14,26 @@
         </div>
     </div>
 </h3>
+<br>
+<br>
 
 <!-- bio -->
 <p align="center"><b>---- Apenas um Programador ----</b></p>
+<br>
+<br>
+
+---
+
+
+<p align="center">
+  <img src="https://i.postimg.cc/YCWJG34c/pc.gif" alt="pc" width="40px" style="vertical-align: middle;">
+  <span style="vertical-align: middle; margin-left: 8px;"><b>Linguagens</b></span>
+</p>
+<br>
+
 
 <!-- languages ​​from above -->
-<p align="center" style="gap: 10px;">
+<p align="center" style="gap: 10px; margin-top: 3em">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" width="70"/>
     &nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="60"/>
@@ -35,6 +49,27 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" width="70"/>
 </p>
 
+---
+
+<p  align="center" style="text-align: center;">
+    <img src="https://i.postimg.cc/CLjGRnhw/lunix.gif" alt="lunix" width="28px" style="vertical-align: middle;">
+    <span style="vertical-align: middle; margin-left: 8px;"><b>Sistemas Operacionais</b></span>
+</p>
+<br>
+
+<p align="center" style="gap: 10px; margin-top: 3em">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="70px" />
+    &nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="70px"/>
+    &nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="70px" />
+          
+</p>
+
+
+<br>
+<br>
+<br>
 <div align="center" style="margin-top: 50px">
   <img height="150" widht="150" src="https://raw.githubusercontent.com/recaihd/recaihd/output/pacman-contribution-graph-dark.svg" alt="Pacman Graph" />
 </div>
