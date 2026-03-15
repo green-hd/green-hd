@@ -25,10 +25,10 @@
 ---
 
 
-<p align="center">
-  <img src="https://i.postimg.cc/YCWJG34c/pc.gif" alt="pc" width="40px" style="vertical-align: middle;">
-  <span style="vertical-align: middle; margin-left: 8px;"><b>Linguagens</b></span>
-</p>
+<h3 align="center">
+  <img src="https://i.postimg.cc/YCWJG34c/pc.gif" alt="pc" width="25px" valign="middle">
+  <span> Linguagens </span>
+</h3>
 <br>
 
 
@@ -51,10 +51,10 @@
 
 ---
 
-<p  align="center" style="text-align: center;">
-    <img src="https://i.postimg.cc/CLjGRnhw/lunix.gif" alt="lunix" width="28px" style="vertical-align: middle;">
-    <span style="vertical-align: middle; margin-left: 8px;"><b>Sistemas Operacionais</b></span>
-</p>
+<h3 align="center">
+  <img src="https://i.postimg.cc/CLjGRnhw/lunix.gif" alt="lunix" width="25px" valign="middle">
+  <span> Sistemas Operacionais </span>
+</h3>
 <br>
 
 <p align="center" style="gap: 10px; margin-top: 3em">
