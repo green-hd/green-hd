@@ -18,7 +18,7 @@
 <br>
 
 <!-- bio -->
-<p align="center"><b>---- Apenas um Programador ----</b></p>
+<p align="center"><b>---- Sempre evoluindo, sempre aprendendo ----</b></p>
 <br>
 <br>
 
